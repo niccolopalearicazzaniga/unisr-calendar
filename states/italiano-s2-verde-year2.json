@@ -39,7 +39,7 @@
     "043dfc2b07e2549291c984db@unirsr-calendar": {
       "date": "2026-12-21",
       "end": "2026-12-21T12:30",
-      "location": "VASARI Aula VA202 (2 piano)",
+      "location": "VASARI Aula VA302 (3 piano)",
       "raw": "10:30-12:30 | Lezione: Istologia (LINEA VERDE) (docente: CANTORE ALESSIO) | Corso di Laurea magistrale in Medicina e Chirurgia 2 | 2",
       "start": "2026-12-21T10:30",
       "subject": "Lezione: Istologia (LINEA VERDE) (docente: CANTORE ALESSIO)",
@@ -143,15 +143,6 @@
       "start": "2026-11-24T08:30",
       "subject": "Lezione: Istologia (LINEA VERDE) (docente: CANTORE ALESSIO)",
       "uid": "12432b6e91201b6a15735d6a@unirsr-calendar"
-    },
-    "12b8954beaca85e152c4b13d@unirsr-calendar": {
-      "date": "2026-11-30",
-      "end": "2026-11-30T12:30",
-      "location": "VASARI Aula VA202 (2 piano)",
-      "raw": "10:30-12:30 | Lezione: Fisiologia (LINEA VERDE) (docente: BUCCINO GIOVANNI) | Corso di Laurea magistrale in Medicina e Chirurgia 2 | 2",
-      "start": "2026-11-30T10:30",
-      "subject": "Lezione: Fisiologia (LINEA VERDE) (docente: BUCCINO GIOVANNI)",
-      "uid": "12b8954beaca85e152c4b13d@unirsr-calendar"
     },
     "1352c1b50ad4acaa523f2aaa@unirsr-calendar": {
       "date": "2026-12-14",

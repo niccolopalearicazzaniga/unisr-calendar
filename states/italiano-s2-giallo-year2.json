@@ -318,7 +318,7 @@
     "3be5a603263112346c27d122@unirsr-calendar": {
       "date": "2026-12-11",
       "end": "2026-12-11T15:30",
-      "location": "BORROMINI Aula BO402 (4 piano)",
+      "location": "BORROMINI Aula BO301 (3 piano)",
       "raw": "13:30-15:30 | Lezione: Genetica Medica (LINEA GIALLA) (docente: SCHAEFFER CELINE) | Corso di Laurea magistrale in Medicina e Chirurgia 2 | 2",
       "start": "2026-12-11T13:30",
       "subject": "Lezione: Genetica Medica (LINEA GIALLA) (docente: SCHAEFFER CELINE)",
@@ -449,15 +449,6 @@
       "start": "2026-11-18T08:30",
       "subject": "Lezione: Istologia (LINEA GIALLA) (docente: LOMBARDO ANGELO LEONE)",
       "uid": "53ae18d816462561faa1a2a6@unirsr-calendar"
-    },
-    "53e0f1a65ad06c89a13a4e1d@unirsr-calendar": {
-      "date": "2026-11-30",
-      "end": "2026-11-30T12:30",
-      "location": "VASARI Aula VA202 (2 piano)",
-      "raw": "10:30-12:30 | Lezione: Fisiologia (LINEA GIALLA) (docente: BUCCINO GIOVANNI) | Corso di Laurea magistrale in Medicina e Chirurgia 2 | 2",
-      "start": "2026-11-30T10:30",
-      "subject": "Lezione: Fisiologia (LINEA GIALLA) (docente: BUCCINO GIOVANNI)",
-      "uid": "53e0f1a65ad06c89a13a4e1d@unirsr-calendar"
     },
     "5439ae5f032efa923a44fd26@unirsr-calendar": {
       "date": "2026-10-06",
@@ -1056,7 +1047,7 @@
     "c29c721fa97f0e11bc86c39e@unirsr-calendar": {
       "date": "2026-12-11",
       "end": "2026-12-11T17:30",
-      "location": "BORROMINI Aula BO101 (1 piano)",
+      "location": "BORROMINI Aula BO301 (3 piano)",
       "raw": "15:30-17:30 | Lezione: Morfologia Umana (LINEA GIALLA) (docente: FALLETTA PAOLA) | Corso di Laurea magistrale in Medicina e Chirurgia 2 | 2",
       "start": "2026-12-11T15:30",
       "subject": "Lezione: Morfologia Umana (LINEA GIALLA) (docente: FALLETTA PAOLA)",
@@ -1398,7 +1389,7 @@
     "f22a6f4667338f8810986392@unirsr-calendar": {
       "date": "2026-12-21",
       "end": "2026-12-21T12:30",
-      "location": "VASARI Aula VA202 (2 piano)",
+      "location": "VASARI Aula VA302 (3 piano)",
       "raw": "10:30-12:30 | Lezione: Istologia (LINEA GIALLA) (docente: CANTORE ALESSIO) | Corso di Laurea magistrale in Medicina e Chirurgia 2 | 2",
       "start": "2026-12-21T10:30",
       "subject": "Lezione: Istologia (LINEA GIALLA) (docente: CANTORE ALESSIO)",

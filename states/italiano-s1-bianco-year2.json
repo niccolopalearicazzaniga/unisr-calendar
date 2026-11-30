@@ -855,15 +855,6 @@
       "subject": "Lezione: Istologia (LINEA BIANCA) (docente: OSTUNI RENATO)",
       "uid": "82351d6b1e59a878ecce8e5b@unirsr-calendar"
     },
-    "8275a9bcffe0113ce43db529@unirsr-calendar": {
-      "date": "2026-12-18",
-      "end": "2026-12-18T10:30",
-      "location": "CANOVA Aula CA101 (1 piano)",
-      "raw": "08:30-10:30 | Lezione: Fisiologia (LINEA BIANCA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
-      "start": "2026-12-18T08:30",
-      "subject": "Lezione: Fisiologia (LINEA BIANCA) (docente: PIEMONTI LORENZO)",
-      "uid": "8275a9bcffe0113ce43db529@unirsr-calendar"
-    },
     "83c10321c1191a9f77e0820b@unirsr-calendar": {
       "date": "2026-12-17",
       "end": "2026-12-17T10:30",
@@ -953,6 +944,15 @@
       "start": "2026-11-13T10:30",
       "subject": "Lezione: Istologia (LINEA BIANCA) (docente: NALDINI LUIGI)",
       "uid": "8c1762fab0484384a62e8c6c@unirsr-calendar"
+    },
+    "8e3bd80fcf5af46b3afb4539@unirsr-calendar": {
+      "date": "2027-01-07",
+      "end": "2027-01-07T12:30",
+      "location": "VASARI Aula VA301 (3 piano)",
+      "raw": "10:30-12:30 | Lezione: Fisiologia (LINEA BIANCA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
+      "start": "2027-01-07T10:30",
+      "subject": "Lezione: Fisiologia (LINEA BIANCA) (docente: PIEMONTI LORENZO)",
+      "uid": "8e3bd80fcf5af46b3afb4539@unirsr-calendar"
     },
     "8f9e6cb736cb353f3b185469@unirsr-calendar": {
       "date": "2026-09-28",
@@ -1134,15 +1134,6 @@
       "subject": "Lezione: Genetica Medica (LINEA BIANCA) (docente: MALTECCA FRANCESCA)",
       "uid": "a648531857aa1bda46f37b0b@unirsr-calendar"
     },
-    "a65c2ee7de2bdf5d9ed6aeba@unirsr-calendar": {
-      "date": "2027-01-11",
-      "end": "2027-01-11T10:30",
-      "location": "CANOVA Aula CA102 (1 piano)",
-      "raw": "08:30-10:30 | Lezione: Fisiologia (LINEA BIANCA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
-      "start": "2027-01-11T08:30",
-      "subject": "Lezione: Fisiologia (LINEA BIANCA) (docente: PIEMONTI LORENZO)",
-      "uid": "a65c2ee7de2bdf5d9ed6aeba@unirsr-calendar"
-    },
     "a6ecffb266cc339b40c18c3e@unirsr-calendar": {
       "date": "2026-10-19",
       "end": "2026-10-19T19:30",
@@ -1169,6 +1160,15 @@
       "start": "2026-12-14T15:30",
       "subject": "Lezione: Morfologia Umana (LINEA BIANCA) (docente: FALLETTA PAOLA)",
       "uid": "ad443ebf07820628dcfadc35@unirsr-calendar"
+    },
+    "ad53537e84854bb52a689c97@unirsr-calendar": {
+      "date": "2027-01-08",
+      "end": "2027-01-08T17:30",
+      "location": "CANOVA Aula CA101 (1 piano)",
+      "raw": "15:30-17:30 | Lezione: Fisiologia (LINEA BIANCA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
+      "start": "2027-01-08T15:30",
+      "subject": "Lezione: Fisiologia (LINEA BIANCA) (docente: PIEMONTI LORENZO)",
+      "uid": "ad53537e84854bb52a689c97@unirsr-calendar"
     },
     "aeaaf305e675c395de90b775@unirsr-calendar": {
       "date": "2026-11-17",
@@ -1350,6 +1350,15 @@
       "subject": "Lezione: Fisiologia (LINEA BIANCA) (docente: CODAZZI FRANCA)",
       "uid": "c982c93192cb5857b4bf560b@unirsr-calendar"
     },
+    "c9b330dc5ba7c20aec0442c8@unirsr-calendar": {
+      "date": "2026-12-17",
+      "end": "2026-12-17T17:30",
+      "location": "CANOVA Aula CA101 (1 piano)",
+      "raw": "15:30-17:30 | Lezione: Fisiologia (LINEA BIANCA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
+      "start": "2026-12-17T15:30",
+      "subject": "Lezione: Fisiologia (LINEA BIANCA) (docente: PIEMONTI LORENZO)",
+      "uid": "c9b330dc5ba7c20aec0442c8@unirsr-calendar"
+    },
     "c9fdd3f7e34a833ff1480b53@unirsr-calendar": {
       "date": "2027-01-08",
       "end": "2027-01-08T15:30",
@@ -1488,7 +1497,7 @@
     "e7174dac4d618df2dcbc8c3c@unirsr-calendar": {
       "date": "2026-12-09",
       "end": "2026-12-09T17:30",
-      "location": "BORROMINI Aula BO202 (2 piano)",
+      "location": "BORROMINI Aula BO302 (3 piano)",
       "raw": "15:30-17:30 | Lezione: Morfologia Umana (LINEA BIANCA) (docente: FALLETTA PAOLA) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2026-12-09T15:30",
       "subject": "Lezione: Morfologia Umana (LINEA BIANCA) (docente: FALLETTA PAOLA)",
@@ -1529,15 +1538,6 @@
       "start": "2026-11-23T15:30",
       "subject": "Lezione: Morfologia Umana (LINEA BIANCA) (docente: RAMELLA MARTINA)",
       "uid": "edc1529a1dc13e76332dfca0@unirsr-calendar"
-    },
-    "ee307d9526a9cce89d6602a1@unirsr-calendar": {
-      "date": "2027-01-13",
-      "end": "2027-01-13T10:30",
-      "location": "VERROCCHIO Aula VE102 (1 piano)",
-      "raw": "08:30-10:30 | Lezione: Fisiologia (LINEA BIANCA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
-      "start": "2027-01-13T08:30",
-      "subject": "Lezione: Fisiologia (LINEA BIANCA) (docente: PIEMONTI LORENZO)",
-      "uid": "ee307d9526a9cce89d6602a1@unirsr-calendar"
     },
     "f0decd036334f970bb40979a@unirsr-calendar": {
       "date": "2026-12-02",
@@ -1623,7 +1623,7 @@
     "faf7ac5713e39890a6906c1a@unirsr-calendar": {
       "date": "2026-12-15",
       "end": "2026-12-15T10:30",
-      "location": "VERROCCHIO Aula VE102 (1 piano)",
+      "location": "VASARI Aula VA101 (1 piano)",
       "raw": "08:30-10:30 | Lezione: Istologia (LINEA BIANCA) (docente: CANTORE ALESSIO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2026-12-15T08:30",
       "subject": "Lezione: Istologia (LINEA BIANCA) (docente: CANTORE ALESSIO)",

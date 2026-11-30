@@ -216,15 +216,6 @@
       "subject": "Lezione: Fisiologia (LINEA VIOLA) (docente: PIEMONTI LORENZO)",
       "uid": "28d3db80307e619f26f93ae0@unirsr-calendar"
     },
-    "29ba3405227fed358231b648@unirsr-calendar": {
-      "date": "2027-01-12",
-      "end": "2027-01-12T10:30",
-      "location": "VASARI Aula VA301 (3 piano)",
-      "raw": "08:30-10:30 | Lezione: Fisiologia (LINEA VIOLA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia 3 | 2",
-      "start": "2027-01-12T08:30",
-      "subject": "Lezione: Fisiologia (LINEA VIOLA) (docente: PIEMONTI LORENZO)",
-      "uid": "29ba3405227fed358231b648@unirsr-calendar"
-    },
     "2cc3fbed66dc1b5ea79d189e@unirsr-calendar": {
       "date": "2026-09-30",
       "end": "2026-09-30T12:30",
@@ -494,15 +485,6 @@
       "start": "2026-10-07T10:30",
       "subject": "Lezione: Istologia (LINEA VIOLA) (docente: CANTORE ALESSIO)",
       "uid": "4fd9107492267e889b969c98@unirsr-calendar"
-    },
-    "5970d0cd1f71ea1145b05b4d@unirsr-calendar": {
-      "date": "2027-01-11",
-      "end": "2027-01-11T12:30",
-      "location": "VASARI Aula VA201 (2 piano)",
-      "raw": "10:30-12:30 | Lezione: Fisiologia (LINEA VIOLA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia 3 | 2",
-      "start": "2027-01-11T10:30",
-      "subject": "Lezione: Fisiologia (LINEA VIOLA) (docente: PIEMONTI LORENZO)",
-      "uid": "5970d0cd1f71ea1145b05b4d@unirsr-calendar"
     },
     "5a9bc40e8bcc4b9bc7348bd9@unirsr-calendar": {
       "date": "2026-11-20",
@@ -1161,6 +1143,15 @@
       "subject": "Lezione: Genetica Medica (LINEA VIOLA) (docente: RAMPOLDI LUCA)",
       "uid": "bcd4a66711d1d169d6c99ee1@unirsr-calendar"
     },
+    "c112b1b90eaa46b827357402@unirsr-calendar": {
+      "date": "2027-01-07",
+      "end": "2027-01-07T10:30",
+      "location": "VASARI Aula VA301 (3 piano)",
+      "raw": "08:30-10:30 | Lezione: Fisiologia (LINEA VIOLA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia 3 | 2",
+      "start": "2027-01-07T08:30",
+      "subject": "Lezione: Fisiologia (LINEA VIOLA) (docente: PIEMONTI LORENZO)",
+      "uid": "c112b1b90eaa46b827357402@unirsr-calendar"
+    },
     "c15a3b089e846867e98fdfb7@unirsr-calendar": {
       "date": "2026-10-19",
       "end": "2026-10-19T10:30",
@@ -1254,7 +1245,7 @@
     "d0c990d915585c2a1d0d1d2e@unirsr-calendar": {
       "date": "2026-12-10",
       "end": "2026-12-10T17:30",
-      "location": "BORROMINI Aula BO301 (3 piano)",
+      "location": "BORROMINI Aula BO101 (1 piano)",
       "raw": "15:30-17:30 | Lezione: Morfologia Umana (LINEA VIOLA) (docente: BONANOMI DARIO) | Corso di Laurea magistrale in Medicina e Chirurgia 3 | 2",
       "start": "2026-12-10T15:30",
       "subject": "Lezione: Morfologia Umana (LINEA VIOLA) (docente: BONANOMI DARIO)",
@@ -1385,6 +1376,15 @@
       "start": "2026-12-10T13:30",
       "subject": "Lezione: Istologia (LINEA VIOLA) (docente: CANTORE ALESSIO)",
       "uid": "f059ce2ac96088a61a593b9c@unirsr-calendar"
+    },
+    "f15f55adda543206714d016f@unirsr-calendar": {
+      "date": "2026-12-14",
+      "end": "2026-12-14T15:30",
+      "location": "VASARI Aula VA202 (2 piano)",
+      "raw": "13:30-15:30 | Lezione: Fisiologia (LINEA VIOLA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia 3 | 2",
+      "start": "2026-12-14T13:30",
+      "subject": "Lezione: Fisiologia (LINEA VIOLA) (docente: PIEMONTI LORENZO)",
+      "uid": "f15f55adda543206714d016f@unirsr-calendar"
     },
     "f20853a0ee21d82bd36d46db@unirsr-calendar": {
       "date": "2026-10-12",

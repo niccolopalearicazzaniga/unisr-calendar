@@ -342,6 +342,15 @@
       "subject": "Lezione: Morfologia Umana (LINEA AZZURRA) (docente: FALLETTA PAOLA)",
       "uid": "352d75b65b6ba0a846f9a125@unirsr-calendar"
     },
+    "36eb5ed97da4e3b0eaa4de92@unirsr-calendar": {
+      "date": "2026-12-17",
+      "end": "2026-12-17T17:30",
+      "location": "CANOVA Aula CA101 (1 piano)",
+      "raw": "15:30-17:30 | Lezione: Fisiologia (LINEA AZZURRA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
+      "start": "2026-12-17T15:30",
+      "subject": "Lezione: Fisiologia (LINEA AZZURRA) (docente: PIEMONTI LORENZO)",
+      "uid": "36eb5ed97da4e3b0eaa4de92@unirsr-calendar"
+    },
     "37420aad83f15783d6ec3f5b@unirsr-calendar": {
       "date": "2026-11-10",
       "end": "2026-11-10T12:30",
@@ -540,15 +549,6 @@
       "subject": "Lezione: Genetica Medica (LINEA AZZURRA) (docente: ZUFFARDI ORSETTA)",
       "uid": "4b0b033229f1aab757eb4bf2@unirsr-calendar"
     },
-    "4ea0a7ceb8a99720ae1f6976@unirsr-calendar": {
-      "date": "2027-01-13",
-      "end": "2027-01-13T10:30",
-      "location": "VERROCCHIO Aula VE102 (1 piano)",
-      "raw": "08:30-10:30 | Lezione: Fisiologia (LINEA AZZURRA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
-      "start": "2027-01-13T08:30",
-      "subject": "Lezione: Fisiologia (LINEA AZZURRA) (docente: PIEMONTI LORENZO)",
-      "uid": "4ea0a7ceb8a99720ae1f6976@unirsr-calendar"
-    },
     "4ea3fa921bc9d7c15f18b385@unirsr-calendar": {
       "date": "2026-11-16",
       "end": "2026-11-16T12:30",
@@ -603,15 +603,6 @@
       "subject": "Lezione: Genetica Medica (LINEA AZZURRA) (docente: MALTECCA FRANCESCA)",
       "uid": "53cffc6f8ed98d2638a0493f@unirsr-calendar"
     },
-    "563f59820e380c592b218d56@unirsr-calendar": {
-      "date": "2026-12-18",
-      "end": "2026-12-18T10:30",
-      "location": "CANOVA Aula CA101 (1 piano)",
-      "raw": "08:30-10:30 | Lezione: Fisiologia (LINEA AZZURRA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
-      "start": "2026-12-18T08:30",
-      "subject": "Lezione: Fisiologia (LINEA AZZURRA) (docente: PIEMONTI LORENZO)",
-      "uid": "563f59820e380c592b218d56@unirsr-calendar"
-    },
     "565faf41345f8cac7523ac41@unirsr-calendar": {
       "date": "2026-10-16",
       "end": "2026-10-16T17:30",
@@ -624,7 +615,7 @@
     "577b60d7cb1b7c335946b7ec@unirsr-calendar": {
       "date": "2026-12-09",
       "end": "2026-12-09T17:30",
-      "location": "BORROMINI Aula BO302 (3 piano)",
+      "location": "BORROMINI Aula BO202 (2 piano)",
       "raw": "15:30-17:30 | Lezione: Istologia (LINEA AZZURRA) (docente: LOMBARDO ANGELO LEONE) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2026-12-09T15:30",
       "subject": "Lezione: Istologia (LINEA AZZURRA) (docente: LOMBARDO ANGELO LEONE)",
@@ -791,6 +782,15 @@
       "start": "2026-11-19T10:30",
       "subject": "Lezione: Istologia (LINEA AZZURRA) (docente: LOMBARDO ANGELO LEONE)",
       "uid": "7622b41fce1fd7ab2ed11351@unirsr-calendar"
+    },
+    "765c232d0e53fb7d724e0526@unirsr-calendar": {
+      "date": "2027-01-07",
+      "end": "2027-01-07T12:30",
+      "location": "VASARI Aula VA301 (3 piano)",
+      "raw": "10:30-12:30 | Lezione: Fisiologia (LINEA AZZURRA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
+      "start": "2027-01-07T10:30",
+      "subject": "Lezione: Fisiologia (LINEA AZZURRA) (docente: PIEMONTI LORENZO)",
+      "uid": "765c232d0e53fb7d724e0526@unirsr-calendar"
     },
     "79b2490aa984fb79218fee63@unirsr-calendar": {
       "date": "2026-11-11",
@@ -1224,6 +1224,15 @@
       "subject": "Lezione: Fisiologia (LINEA AZZURRA) (docente: BETTEGAZZI BARBARA)",
       "uid": "bec7f4d558523b39cc4e7d0e@unirsr-calendar"
     },
+    "bee97aab6652fb2ed2501ea8@unirsr-calendar": {
+      "date": "2027-01-08",
+      "end": "2027-01-08T17:30",
+      "location": "CANOVA Aula CA101 (1 piano)",
+      "raw": "15:30-17:30 | Lezione: Fisiologia (LINEA AZZURRA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
+      "start": "2027-01-08T15:30",
+      "subject": "Lezione: Fisiologia (LINEA AZZURRA) (docente: PIEMONTI LORENZO)",
+      "uid": "bee97aab6652fb2ed2501ea8@unirsr-calendar"
+    },
     "c4fc6e8835da6813af3ed0f2@unirsr-calendar": {
       "date": "2027-01-08",
       "end": "2027-01-08T10:30",
@@ -1272,7 +1281,7 @@
     "c94686235197ccb83fb45764@unirsr-calendar": {
       "date": "2026-12-15",
       "end": "2026-12-15T10:30",
-      "location": "VERROCCHIO Aula VE102 (1 piano)",
+      "location": "VASARI Aula VA101 (1 piano)",
       "raw": "08:30-10:30 | Lezione: Istologia (LINEA AZZURRA) (docente: CANTORE ALESSIO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2026-12-15T08:30",
       "subject": "Lezione: Istologia (LINEA AZZURRA) (docente: CANTORE ALESSIO)",
@@ -1637,15 +1646,6 @@
       "start": "2026-12-15T15:30",
       "subject": "Lezione: Morfologia Umana (LINEA AZZURRA) (docente: TACCHETTI CARLO)",
       "uid": "fb3426e8416e28fd7e11c125@unirsr-calendar"
-    },
-    "fc4277e75d00fe7fca75cad1@unirsr-calendar": {
-      "date": "2027-01-11",
-      "end": "2027-01-11T10:30",
-      "location": "CANOVA Aula CA102 (1 piano)",
-      "raw": "08:30-10:30 | Lezione: Fisiologia (LINEA AZZURRA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
-      "start": "2027-01-11T08:30",
-      "subject": "Lezione: Fisiologia (LINEA AZZURRA) (docente: PIEMONTI LORENZO)",
-      "uid": "fc4277e75d00fe7fca75cad1@unirsr-calendar"
     },
     "fc9c77f9fcd4d5841d6ed74a@unirsr-calendar": {
       "date": "2026-10-16",
