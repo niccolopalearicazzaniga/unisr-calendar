@@ -252,6 +252,15 @@
       "subject": "Lezione: Fisiologia (LINEA AZZURRA) (docente: ZIPPO ANTONIO GIULIANO)",
       "uid": "26db32b733973e9f8a384f86@unirsr-calendar"
     },
+    "27737ce6f3384abfb4d69fcf@unirsr-calendar": {
+      "date": "2027-01-07",
+      "end": "2027-01-07T10:30",
+      "location": "VASARI Aula VA301 (3 piano)",
+      "raw": "08:30-10:30 | Lezione: Fisiologia (LINEA AZZURRA) (docente: POZZER DIEGO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
+      "start": "2027-01-07T08:30",
+      "subject": "Lezione: Fisiologia (LINEA AZZURRA) (docente: POZZER DIEGO)",
+      "uid": "27737ce6f3384abfb4d69fcf@unirsr-calendar"
+    },
     "27ec9bc1c480a101bdd1b2f2@unirsr-calendar": {
       "date": "2026-12-02",
       "end": "2026-12-02T12:30",
@@ -696,7 +705,7 @@
     "6b76850ea403bcb474333a3c@unirsr-calendar": {
       "date": "2026-12-17",
       "end": "2026-12-17T19:30",
-      "location": "CANOVA Aula CA102 (1 piano)",
+      "location": "CANOVA Aula CA202 (2 piano)",
       "raw": "17:30-19:30 | Lezione: Metodologia della ricerca: dalla medicina di base alla rianimazione (docente: LANDONI GIOVANNI) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2026-12-17T17:30",
       "subject": "Lezione: Metodologia della ricerca: dalla medicina di base alla rianimazione (docente: LANDONI GIOVANNI)",
@@ -891,15 +900,6 @@
       "subject": "Lezione: Genetica Medica (LINEA AZZURRA) (docente: MALTECCA FRANCESCA)",
       "uid": "8db0bb8b33028245d72d61a6@unirsr-calendar"
     },
-    "8e8692746a5c065a8a5a55d7@unirsr-calendar": {
-      "date": "2027-01-13",
-      "end": "2027-01-13T15:30",
-      "location": "BORROMINI Aula BO202 (2 piano)",
-      "raw": "13:30-15:30 | Lezione: Fisiologia (LINEA AZZURRA) (docente: POZZER DIEGO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
-      "start": "2027-01-13T13:30",
-      "subject": "Lezione: Fisiologia (LINEA AZZURRA) (docente: POZZER DIEGO)",
-      "uid": "8e8692746a5c065a8a5a55d7@unirsr-calendar"
-    },
     "90b5ba64491dbe32bbcac137@unirsr-calendar": {
       "date": "2026-10-14",
       "end": "2026-10-14T15:30",
@@ -948,7 +948,7 @@
     "96397ec4b13763d2398eea35@unirsr-calendar": {
       "date": "2026-12-16",
       "end": "2026-12-16T15:30",
-      "location": "CANOVA Aula CA102 (1 piano)",
+      "location": "VASARI Aula VA102 (1 piano)",
       "raw": "13:30-15:30 | Lezione: Morfologia Umana (LINEA AZZURRA) (docente: TACCHETTI CARLO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2026-12-16T13:30",
       "subject": "Lezione: Morfologia Umana (LINEA AZZURRA) (docente: TACCHETTI CARLO)",

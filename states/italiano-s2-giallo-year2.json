@@ -957,7 +957,7 @@
     "b3457a39f6736c8ca66e4109@unirsr-calendar": {
       "date": "2026-12-21",
       "end": "2026-12-21T15:30",
-      "location": "CANOVA Aula CA101 (1 piano)",
+      "location": "VASARI Aula VA101 (1 piano)",
       "raw": "13:30-15:30 | Lezione: Istologia (LINEA GIALLA) (docente: OSTUNI RENATO) | Corso di Laurea magistrale in Medicina e Chirurgia 2 | 2",
       "start": "2026-12-21T13:30",
       "subject": "Lezione: Istologia (LINEA GIALLA) (docente: OSTUNI RENATO)",
@@ -1227,7 +1227,7 @@
     "db7d9f37f825d16a5ba9d41b@unirsr-calendar": {
       "date": "2026-12-21",
       "end": "2026-12-21T17:30",
-      "location": "CANOVA Aula CA101 (1 piano)",
+      "location": "VASARI Aula VA101 (1 piano)",
       "raw": "15:30-17:30 | Lezione: Genetica Medica (LINEA GIALLA) (docente: GIGLIO SABRINA RITA) | Corso di Laurea magistrale in Medicina e Chirurgia 2 | 2",
       "start": "2026-12-21T15:30",
       "subject": "Lezione: Genetica Medica (LINEA GIALLA) (docente: GIGLIO SABRINA RITA)",
@@ -1322,6 +1322,15 @@
       "start": "2026-11-30T08:30",
       "subject": "Lezione: Morfologia Umana (LINEA GIALLA) (docente: CORTESE KATIA)",
       "uid": "e579c78a890d8f50e39af887@unirsr-calendar"
+    },
+    "e6f3178e97758f475f26f3c3@unirsr-calendar": {
+      "date": "2026-12-04",
+      "end": "2026-12-04T17:30",
+      "location": "CANOVA Aula CA302 (3 piano)",
+      "raw": "15:30-17:30 | Lezione: Fisiologia (LINEA GIALLA) (docente: BUCCINO GIOVANNI) | Corso di Laurea magistrale in Medicina e Chirurgia 2 | 2",
+      "start": "2026-12-04T15:30",
+      "subject": "Lezione: Fisiologia (LINEA GIALLA) (docente: BUCCINO GIOVANNI)",
+      "uid": "e6f3178e97758f475f26f3c3@unirsr-calendar"
     },
     "e75d493091f8c8b6617b93dd@unirsr-calendar": {
       "date": "2026-12-18",

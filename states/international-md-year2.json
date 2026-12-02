@@ -9,6 +9,15 @@
       "subject": "Lezione: Human Histology (docente: GRITTI ANGELA)",
       "uid": "0114514c2f29a80ffef31c5b@unirsr-calendar"
     },
+    "01322295bba02deef3cd9d0e@unirsr-calendar": {
+      "date": "2026-12-14",
+      "end": "2026-12-14T15:30",
+      "location": "VASARI Aula VA401 (4 piano)",
+      "raw": "13:30-15:30 | Lezione: Human Anatomy (docente: PLACELLA GIACOMO) | International MD Program Corso di Laurea Magistrale in Medicina e Chirurgia | 2",
+      "start": "2026-12-14T13:30",
+      "subject": "Lezione: Human Anatomy (docente: PLACELLA GIACOMO)",
+      "uid": "01322295bba02deef3cd9d0e@unirsr-calendar"
+    },
     "01fb2fa3230050f435e5942c@unirsr-calendar": {
       "date": "2026-12-02",
       "end": "2026-12-02T17:30",
@@ -1332,6 +1341,15 @@
       "subject": "Lezione: Health Communication and Misinformation (docente: FLORIS MARA)",
       "uid": "b31f5d8d758800973ada6da1@unirsr-calendar"
     },
+    "b3552e1d785c71418e89f012@unirsr-calendar": {
+      "date": "2026-12-02",
+      "end": "2026-12-02T18:30",
+      "location": "DIBIT2 Aula CENTRO SIMULAZIONE (piano -1)",
+      "raw": "15:30-18:30 | Lezione: Basic medical maneuvers (docente: TOMAJER VALENTINA) | International MD Program Corso di Laurea Magistrale in Medicina e Chirurgia | 2",
+      "start": "2026-12-02T15:30",
+      "subject": "Lezione: Basic medical maneuvers (docente: TOMAJER VALENTINA)",
+      "uid": "b3552e1d785c71418e89f012@unirsr-calendar"
+    },
     "b399a51a93e955106f44b6cd@unirsr-calendar": {
       "date": "2026-11-04",
       "end": "2026-11-04T15:30",
@@ -1862,15 +1880,6 @@
       "start": "2027-01-12T15:30",
       "subject": "Lezione: Health Communication and Misinformation (docente: FLORIS MARA)",
       "uid": "fda72a98fbbcea86171beb4a@unirsr-calendar"
-    },
-    "fef31a01aeaaebd30e913dae@unirsr-calendar": {
-      "date": "2026-12-02",
-      "end": "2026-12-02T15:30",
-      "location": "BORROMINI Aula BO101 (1 piano)",
-      "raw": "13:30-15:30 | Lezione: Human Anatomy (docente: PLACELLA GIACOMO) | International MD Program Corso di Laurea Magistrale in Medicina e Chirurgia | 2",
-      "start": "2026-12-02T13:30",
-      "subject": "Lezione: Human Anatomy (docente: PLACELLA GIACOMO)",
-      "uid": "fef31a01aeaaebd30e913dae@unirsr-calendar"
     },
     "ff22e912e9469771d61faade@unirsr-calendar": {
       "date": "2026-11-19",

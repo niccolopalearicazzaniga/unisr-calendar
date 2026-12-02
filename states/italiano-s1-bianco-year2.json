@@ -108,6 +108,15 @@
       "subject": "Lezione: Genetica Medica (LINEA BIANCA) (docente: MALTECCA FRANCESCA)",
       "uid": "125a390fa8e23a7352616f95@unirsr-calendar"
     },
+    "1678276a295af1c07e084916@unirsr-calendar": {
+      "date": "2027-01-07",
+      "end": "2027-01-07T10:30",
+      "location": "VASARI Aula VA301 (3 piano)",
+      "raw": "08:30-10:30 | Lezione: Fisiologia (LINEA BIANCA) (docente: POZZER DIEGO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
+      "start": "2027-01-07T08:30",
+      "subject": "Lezione: Fisiologia (LINEA BIANCA) (docente: POZZER DIEGO)",
+      "uid": "1678276a295af1c07e084916@unirsr-calendar"
+    },
     "176ab4adafeb86e736acaf15@unirsr-calendar": {
       "date": "2026-10-15",
       "end": "2026-10-15T10:30",
@@ -282,7 +291,7 @@
     "2c398d34433b2011ea5720cb@unirsr-calendar": {
       "date": "2026-12-17",
       "end": "2026-12-17T19:30",
-      "location": "CANOVA Aula CA102 (1 piano)",
+      "location": "CANOVA Aula CA202 (2 piano)",
       "raw": "17:30-19:30 | Lezione: Metodologia della ricerca: dalla medicina di base alla rianimazione (docente: LANDONI GIOVANNI) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2026-12-17T17:30",
       "subject": "Lezione: Metodologia della ricerca: dalla medicina di base alla rianimazione (docente: LANDONI GIOVANNI)",
@@ -651,7 +660,7 @@
     "64b3641a015a5d8c723b8b87@unirsr-calendar": {
       "date": "2026-12-09",
       "end": "2026-12-09T15:30",
-      "location": "BORROMINI Aula BO302 (3 piano)",
+      "location": "VASARI Aula VA401 (4 piano)",
       "raw": "13:30-15:30 | Lezione: Istologia (LINEA BIANCA) (docente: LOMBARDO ANGELO LEONE) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2026-12-09T13:30",
       "subject": "Lezione: Istologia (LINEA BIANCA) (docente: LOMBARDO ANGELO LEONE)",
@@ -660,7 +669,7 @@
     "65516e196af461819c3006ed@unirsr-calendar": {
       "date": "2026-12-16",
       "end": "2026-12-16T15:30",
-      "location": "CANOVA Aula CA102 (1 piano)",
+      "location": "VASARI Aula VA102 (1 piano)",
       "raw": "13:30-15:30 | Lezione: Morfologia Umana (LINEA BIANCA) (docente: TACCHETTI CARLO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2026-12-16T13:30",
       "subject": "Lezione: Morfologia Umana (LINEA BIANCA) (docente: TACCHETTI CARLO)",
@@ -1025,15 +1034,6 @@
       "start": "2026-11-12T08:30",
       "subject": "Lezione: Morfologia Umana (LINEA BIANCA) (docente: FALLETTA PAOLA)",
       "uid": "99e97fb04f3529891732f52f@unirsr-calendar"
-    },
-    "9cc752c4f90ec4125cac898a@unirsr-calendar": {
-      "date": "2027-01-13",
-      "end": "2027-01-13T17:30",
-      "location": "BORROMINI Aula BO302 (3 piano)",
-      "raw": "15:30-17:30 | Lezione: Fisiologia (LINEA BIANCA) (docente: POZZER DIEGO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
-      "start": "2027-01-13T15:30",
-      "subject": "Lezione: Fisiologia (LINEA BIANCA) (docente: POZZER DIEGO)",
-      "uid": "9cc752c4f90ec4125cac898a@unirsr-calendar"
     },
     "9d28642c14b9b11603405e5b@unirsr-calendar": {
       "date": "2026-10-13",
@@ -1497,7 +1497,7 @@
     "e7174dac4d618df2dcbc8c3c@unirsr-calendar": {
       "date": "2026-12-09",
       "end": "2026-12-09T17:30",
-      "location": "BORROMINI Aula BO302 (3 piano)",
+      "location": "VASARI Aula VA401 (4 piano)",
       "raw": "15:30-17:30 | Lezione: Morfologia Umana (LINEA BIANCA) (docente: FALLETTA PAOLA) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2026-12-09T15:30",
       "subject": "Lezione: Morfologia Umana (LINEA BIANCA) (docente: FALLETTA PAOLA)",

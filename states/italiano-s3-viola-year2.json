@@ -486,6 +486,15 @@
       "subject": "Lezione: Istologia (LINEA VIOLA) (docente: CANTORE ALESSIO)",
       "uid": "4fd9107492267e889b969c98@unirsr-calendar"
     },
+    "5a18f299fe582953128c4fc8@unirsr-calendar": {
+      "date": "2027-01-08",
+      "end": "2027-01-08T10:30",
+      "location": "CANOVA Aula CA201 (2 piano)",
+      "raw": "08:30-10:30 | Lezione: Fisiologia (LINEA VIOLA) (docente: POZZER DIEGO) | Corso di Laurea magistrale in Medicina e Chirurgia 3 | 2",
+      "start": "2027-01-08T08:30",
+      "subject": "Lezione: Fisiologia (LINEA VIOLA) (docente: POZZER DIEGO)",
+      "uid": "5a18f299fe582953128c4fc8@unirsr-calendar"
+    },
     "5a9bc40e8bcc4b9bc7348bd9@unirsr-calendar": {
       "date": "2026-11-20",
       "end": "2026-11-20T12:30",
@@ -1146,7 +1155,7 @@
     "c112b1b90eaa46b827357402@unirsr-calendar": {
       "date": "2027-01-07",
       "end": "2027-01-07T10:30",
-      "location": "VASARI Aula VA301 (3 piano)",
+      "location": "VASARI Aula VA302 (3 piano)",
       "raw": "08:30-10:30 | Lezione: Fisiologia (LINEA VIOLA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia 3 | 2",
       "start": "2027-01-07T08:30",
       "subject": "Lezione: Fisiologia (LINEA VIOLA) (docente: PIEMONTI LORENZO)",
@@ -1215,15 +1224,6 @@
       "subject": "Lezione: Istologia (LINEA VIOLA) (docente: CANTORE ALESSIO)",
       "uid": "c90235a83d7cc7f4a14a070d@unirsr-calendar"
     },
-    "c92876f74758ff071c9c6516@unirsr-calendar": {
-      "date": "2027-01-12",
-      "end": "2027-01-12T15:30",
-      "location": "BORROMINI Aula BO401 (4 piano)",
-      "raw": "13:30-15:30 | Lezione: Fisiologia (LINEA VIOLA) (docente: POZZER DIEGO) | Corso di Laurea magistrale in Medicina e Chirurgia 3 | 2",
-      "start": "2027-01-12T13:30",
-      "subject": "Lezione: Fisiologia (LINEA VIOLA) (docente: POZZER DIEGO)",
-      "uid": "c92876f74758ff071c9c6516@unirsr-calendar"
-    },
     "ccdccd1212764d4a524397bf@unirsr-calendar": {
       "date": "2026-09-22",
       "end": "2026-09-22T10:30",
@@ -1236,7 +1236,7 @@
     "cfd8275bbb1f9cf1ceb70f82@unirsr-calendar": {
       "date": "2026-12-15",
       "end": "2026-12-15T17:30",
-      "location": "BORROMINI Aula BO202 (2 piano)",
+      "location": "VASARI Aula VA101 (1 piano)",
       "raw": "15:30-17:30 | Lezione: Morfologia Umana (LINEA VIOLA) (docente: CASONI FILIPPO) | Corso di Laurea magistrale in Medicina e Chirurgia 3 | 2",
       "start": "2026-12-15T15:30",
       "subject": "Lezione: Morfologia Umana (LINEA VIOLA) (docente: CASONI FILIPPO)",
