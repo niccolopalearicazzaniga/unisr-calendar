@@ -639,6 +639,15 @@
       "subject": "Lezione: Health Communication and Misinformation (docente: FLORIS MARA)",
       "uid": "54bec6c48978f5b57ec7b0d0@unirsr-calendar"
     },
+    "5567fa3d930f9ce10d66d6df@unirsr-calendar": {
+      "date": "2026-12-11",
+      "end": "2026-12-11T12:30",
+      "location": "VASARI Aula VA401 (4 piano)",
+      "raw": "10:30-12:30 | Lezione: Human Histology (docente: GRITTI ANGELA) | International MD Program Corso di Laurea Magistrale in Medicina e Chirurgia | 2",
+      "start": "2026-12-11T10:30",
+      "subject": "Lezione: Human Histology (docente: GRITTI ANGELA)",
+      "uid": "5567fa3d930f9ce10d66d6df@unirsr-calendar"
+    },
     "560e46d569e5062145d27a29@unirsr-calendar": {
       "date": "2026-11-17",
       "end": "2026-11-17T18:30",
@@ -836,15 +845,6 @@
       "start": "2026-11-23T10:30",
       "subject": "Lezione: Physiology (docente: BOLAMPERTI SIMONA)",
       "uid": "6e943c3f7dcad43f959380d7@unirsr-calendar"
-    },
-    "6ec97506c410d57907b48c30@unirsr-calendar": {
-      "date": "2026-12-09",
-      "end": "2026-12-09T17:30",
-      "location": "BORROMINI Aula BO301 (3 piano)",
-      "raw": "15:30-17:30 | Lezione: Artificial Intelligence (AI) in medicine (docente: CONSOLO FILIPPO) | International MD Program Corso di Laurea Magistrale in Medicina e Chirurgia | 2",
-      "start": "2026-12-09T15:30",
-      "subject": "Lezione: Artificial Intelligence (AI) in medicine (docente: CONSOLO FILIPPO)",
-      "uid": "6ec97506c410d57907b48c30@unirsr-calendar"
     },
     "7182f067a2c4fe9076e66c9f@unirsr-calendar": {
       "date": "2026-12-04",
@@ -1601,6 +1601,15 @@
       "start": "2026-11-11T15:30",
       "subject": "Lezione: Flow cytometry in translational and clinical science (docente: ANSELMO ACHILLE)",
       "uid": "d3f58dae93b049b0e15f94c4@unirsr-calendar"
+    },
+    "d79e9625d77b3c8aa3555c83@unirsr-calendar": {
+      "date": "2026-12-11",
+      "end": "2026-12-11T17:30",
+      "location": "BORROMINI Aula BO101 (1 piano)",
+      "raw": "15:30-17:30 | Lezione: Artificial Intelligence (AI) in medicine (docente: CONSOLO FILIPPO) | International MD Program Corso di Laurea Magistrale in Medicina e Chirurgia | 2",
+      "start": "2026-12-11T15:30",
+      "subject": "Lezione: Artificial Intelligence (AI) in medicine (docente: CONSOLO FILIPPO)",
+      "uid": "d79e9625d77b3c8aa3555c83@unirsr-calendar"
     },
     "d8903b4b0e579ddc00f57af6@unirsr-calendar": {
       "date": "2027-01-11",

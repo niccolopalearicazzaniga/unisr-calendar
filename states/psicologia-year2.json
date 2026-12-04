@@ -72,14 +72,14 @@
       "subject": "Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN)",
       "uid": "1614642113ac6240e50fa65d@unirsr-calendar"
     },
-    "17eb7a8ad1650097d9fc3f34@unirsr-calendar": {
-      "date": "2026-12-04",
-      "end": "2026-12-04T16:00",
-      "location": "DONATELLO Aula DO102 (1 piano)",
+    "19de1ecba4b0ede15d9f3217@unirsr-calendar": {
+      "date": "2026-12-18",
+      "end": "2026-12-18T16:00",
+      "location": "DONATELLO Aula DO101 (1 piano)",
       "raw": "14:00-16:00 | Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN) | Corso di Laurea in Scienze e Tecniche Psicologiche | 2",
-      "start": "2026-12-04T14:00",
+      "start": "2026-12-18T14:00",
       "subject": "Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN)",
-      "uid": "17eb7a8ad1650097d9fc3f34@unirsr-calendar"
+      "uid": "19de1ecba4b0ede15d9f3217@unirsr-calendar"
     },
     "1cd6c30e6dfb0b2e1a91740a@unirsr-calendar": {
       "date": "2026-11-06",
@@ -89,6 +89,15 @@
       "start": "2026-11-06T14:00",
       "subject": "Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN)",
       "uid": "1cd6c30e6dfb0b2e1a91740a@unirsr-calendar"
+    },
+    "1ea3a1d72b115e839284a407@unirsr-calendar": {
+      "date": "2026-12-17",
+      "end": "2026-12-17T16:00",
+      "location": "DONATELLO Aula DO102 (1 piano)",
+      "raw": "14:00-16:00 | Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN) | Corso di Laurea in Scienze e Tecniche Psicologiche | 2",
+      "start": "2026-12-17T14:00",
+      "subject": "Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN)",
+      "uid": "1ea3a1d72b115e839284a407@unirsr-calendar"
     },
     "1f0de89c819ccf8ec82a92c5@unirsr-calendar": {
       "date": "2026-12-14",
@@ -405,15 +414,6 @@
       "subject": "Lezione: Gender studies: filosofia e metodologia (docente: DI MATTEI VALENTINA ELISABETTA)",
       "uid": "8003cf243999c069ab315cd6@unirsr-calendar"
     },
-    "80bd7a7f5e8ff2fe8b5c0956@unirsr-calendar": {
-      "date": "2026-12-11",
-      "end": "2026-12-11T18:00",
-      "location": "DONATELLO Aula DO102 (1 piano)",
-      "raw": "16:00-18:00 | Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN) | Corso di Laurea in Scienze e Tecniche Psicologiche | 2",
-      "start": "2026-12-11T16:00",
-      "subject": "Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN)",
-      "uid": "80bd7a7f5e8ff2fe8b5c0956@unirsr-calendar"
-    },
     "8195b0a0e0e744ad8213f3ff@unirsr-calendar": {
       "date": "2026-10-29",
       "end": "2026-10-29T16:00",
@@ -485,6 +485,15 @@
       "start": "2026-11-04T09:00",
       "subject": "Lezione: Psicopatologia e semeiotica psichiatrica (docente: BENEDETTI FRANCESCO)",
       "uid": "92e3b6305e3c3e93a6a5a66e@unirsr-calendar"
+    },
+    "9351262693c6c05d74ce69e8@unirsr-calendar": {
+      "date": "2026-12-18",
+      "end": "2026-12-18T18:00",
+      "location": "DONATELLO Aula DO101 (1 piano)",
+      "raw": "16:00-18:00 | Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN) | Corso di Laurea in Scienze e Tecniche Psicologiche | 2",
+      "start": "2026-12-18T16:00",
+      "subject": "Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN)",
+      "uid": "9351262693c6c05d74ce69e8@unirsr-calendar"
     },
     "942c0fa1ba33b5647c4bfd4f@unirsr-calendar": {
       "date": "2026-11-10",
@@ -630,6 +639,15 @@
       "subject": "Lezione: Intelligenza artificiale e nuove forme di comunicazione: dalla cultura digitale a ChatGPT. (docente: NIZZOLI ANTONIO)",
       "uid": "b3e866b487041c6a0229ecb8@unirsr-calendar"
     },
+    "b3ffe697c5b1c7971fee72a3@unirsr-calendar": {
+      "date": "2026-12-17",
+      "end": "2026-12-17T18:00",
+      "location": "DONATELLO Aula DO102 (1 piano)",
+      "raw": "16:00-18:00 | Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN) | Corso di Laurea in Scienze e Tecniche Psicologiche | 2",
+      "start": "2026-12-17T16:00",
+      "subject": "Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN)",
+      "uid": "b3ffe697c5b1c7971fee72a3@unirsr-calendar"
+    },
     "b457c64220ddf220478d1724@unirsr-calendar": {
       "date": "2026-10-28",
       "end": "2026-10-28T13:00",
@@ -638,15 +656,6 @@
       "start": "2026-10-28T11:00",
       "subject": "Lezione: Psicopatologia e semeiotica psichiatrica (docente: BENEDETTI FRANCESCO)",
       "uid": "b457c64220ddf220478d1724@unirsr-calendar"
-    },
-    "b51f0030f166c1a149be809b@unirsr-calendar": {
-      "date": "2026-12-11",
-      "end": "2026-12-11T16:00",
-      "location": "DONATELLO Aula DO102 (1 piano)",
-      "raw": "14:00-16:00 | Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN) | Corso di Laurea in Scienze e Tecniche Psicologiche | 2",
-      "start": "2026-12-11T14:00",
-      "subject": "Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN)",
-      "uid": "b51f0030f166c1a149be809b@unirsr-calendar"
     },
     "b835dadc3058a6118a5fc5d3@unirsr-calendar": {
       "date": "2026-12-01",
@@ -782,15 +791,6 @@
       "start": "2026-11-11T16:00",
       "subject": "Lezione: Psicopatologia descrittiva (docente: PAOLINI MARCO)",
       "uid": "e4e239649a66ddc61d28e99b@unirsr-calendar"
-    },
-    "e4f0ea48e56371b879cc4710@unirsr-calendar": {
-      "date": "2026-12-04",
-      "end": "2026-12-04T18:00",
-      "location": "DONATELLO Aula DO102 (1 piano)",
-      "raw": "16:00-18:00 | Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN) | Corso di Laurea in Scienze e Tecniche Psicologiche | 2",
-      "start": "2026-12-04T16:00",
-      "subject": "Lezione: Neuropsicologia cognitiva (docente: ABUTALEBI JUBIN)",
-      "uid": "e4f0ea48e56371b879cc4710@unirsr-calendar"
     },
     "e98925a1730409010dd4e150@unirsr-calendar": {
       "date": "2026-11-18",

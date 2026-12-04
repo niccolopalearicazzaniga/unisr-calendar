@@ -90,6 +90,15 @@
       "subject": "Lezione: 1 - Infermieristica Generale, Clinica e Metodologia Applicata (docente: BANDIERA ELENA)",
       "uid": "19d1d8f8fbb8140ce68d0f3d@unirsr-calendar"
     },
+    "1e6b62847f12dfb0b53ff4fc@unirsr-calendar": {
+      "date": "2026-12-22",
+      "end": "2026-12-22T18:00",
+      "location": "DIBIT2 Aula ERACLITO (1 piano)",
+      "raw": "16:00-18:00 | Lezione: 4 - Promozione della salute e della sicurezza (docente: CARLETTI SILVIA) | Corso di Laurea in Infermieristica | 1",
+      "start": "2026-12-22T16:00",
+      "subject": "Lezione: 4 - Promozione della salute e della sicurezza (docente: CARLETTI SILVIA)",
+      "uid": "1e6b62847f12dfb0b53ff4fc@unirsr-calendar"
+    },
     "1f77d104d9a026ebb95d0b92@unirsr-calendar": {
       "date": "2026-11-18",
       "end": "2026-11-18T18:00",
@@ -416,10 +425,10 @@
     },
     "657bbcadb8bad43330bb50b9@unirsr-calendar": {
       "date": "2026-12-16",
-      "end": "2026-12-16T11:00",
+      "end": "2026-12-16T13:00",
       "location": "DIBIT2 Aula ERACLITO (1 piano)",
-      "raw": "09:00-11:00 | Lezione: 2 - Fondamenti biomolecolari della vita (docente: PICCOLI MARCO) | Corso di Laurea in Infermieristica | 1",
-      "start": "2026-12-16T09:00",
+      "raw": "11:00-13:00 | Lezione: 2 - Fondamenti biomolecolari della vita (docente: PICCOLI MARCO) | Corso di Laurea in Infermieristica | 1",
+      "start": "2026-12-16T11:00",
       "subject": "Lezione: 2 - Fondamenti biomolecolari della vita (docente: PICCOLI MARCO)",
       "uid": "657bbcadb8bad43330bb50b9@unirsr-calendar"
     },
@@ -557,15 +566,6 @@
       "start": "2026-11-13T14:00",
       "subject": "Lezione: 4 - Promozione della salute e della sicurezza (docente: SIGNORELLI CARLO/BLANDI LORENZO)",
       "uid": "77cb39b5e6083a3fb9992f18@unirsr-calendar"
-    },
-    "79c184c4cdba934cc9f82045@unirsr-calendar": {
-      "date": "2026-12-16",
-      "end": "2026-12-16T13:00",
-      "location": "DIBIT2 Aula ERACLITO (1 piano)",
-      "raw": "11:00-13:00 | Lezione: 4 - Promozione della salute e della sicurezza (docente: CARLETTI SILVIA) | Corso di Laurea in Infermieristica | 1",
-      "start": "2026-12-16T11:00",
-      "subject": "Lezione: 4 - Promozione della salute e della sicurezza (docente: CARLETTI SILVIA)",
-      "uid": "79c184c4cdba934cc9f82045@unirsr-calendar"
     },
     "7a8a8526c63cecd006d2e92a@unirsr-calendar": {
       "date": "2026-11-16",
