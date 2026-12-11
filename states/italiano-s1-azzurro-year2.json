@@ -119,10 +119,10 @@
     },
     "167c5824f88e711f1d554706@unirsr-calendar": {
       "date": "2026-12-18",
-      "end": "2026-12-18T17:30",
-      "location": "CANOVA Aula CA202 (2 piano)",
-      "raw": "15:30-17:30 | Lezione: Genetica Medica (LINEA AZZURRA) (docente: MALTECCA FRANCESCA) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
-      "start": "2026-12-18T15:30",
+      "end": "2026-12-18T10:30",
+      "location": "CANOVA Aula CA101 (1 piano)",
+      "raw": "08:30-10:30 | Lezione: Genetica Medica (LINEA AZZURRA) (docente: MALTECCA FRANCESCA) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
+      "start": "2026-12-18T08:30",
       "subject": "Lezione: Genetica Medica (LINEA AZZURRA) (docente: MALTECCA FRANCESCA)",
       "uid": "167c5824f88e711f1d554706@unirsr-calendar"
     },
