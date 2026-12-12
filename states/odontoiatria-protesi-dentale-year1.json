@@ -45,6 +45,15 @@
       "subject": "Lezione: Statistica medica ed epidemiologia (docente: AMBROSI ALESSANDRO)",
       "uid": "062c30a6bf04f76e979f85c0@unirsr-calendar"
     },
+    "06e2dd55ab8e336f5c12005a@unirsr-calendar": {
+      "date": "2027-01-08",
+      "end": "2027-01-08T13:30",
+      "location": "DIBIT1 Aula AVICENNA (piano terra)",
+      "raw": "11:30-13:30 | Lezione: Fisica (docente: ZAMBRANO SAMUEL) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
+      "start": "2027-01-08T11:30",
+      "subject": "Lezione: Fisica (docente: ZAMBRANO SAMUEL)",
+      "uid": "06e2dd55ab8e336f5c12005a@unirsr-calendar"
+    },
     "0861ed48df2abe0066348586@unirsr-calendar": {
       "date": "2026-11-10",
       "end": "2026-11-10T11:30",
@@ -89,6 +98,15 @@
       "start": "2026-11-11T11:30",
       "subject": "Lezione: Statistica medica ed epidemiologia (docente: AMBROSI ALESSANDRO)",
       "uid": "0b01f08c5cb10b19081c7611@unirsr-calendar"
+    },
+    "0c65b37743f2a58171f86a43@unirsr-calendar": {
+      "date": "2027-01-14",
+      "end": "2027-01-14T11:30",
+      "location": "DIBIT1 Aula AVICENNA (piano terra)",
+      "raw": "09:30-11:30 | Lezione: Fisica (docente: ALOI ERIKA) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
+      "start": "2027-01-14T09:30",
+      "subject": "Lezione: Fisica (docente: ALOI ERIKA)",
+      "uid": "0c65b37743f2a58171f86a43@unirsr-calendar"
     },
     "0e3ca0a1e507614e6d159885@unirsr-calendar": {
       "date": "2026-11-16",
@@ -288,15 +306,6 @@
       "subject": "Lezione: Fisica (docente: ALOI ERIKA)",
       "uid": "224fec07001060078367610b@unirsr-calendar"
     },
-    "247087505cb74acc09953a3e@unirsr-calendar": {
-      "date": "2027-01-20",
-      "end": "2027-01-20T11:30",
-      "location": "DIBIT1 Aula AVICENNA (piano terra)",
-      "raw": "09:30-11:30 | Lezione: Fisica (docente: MAZZA DAVIDE) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
-      "start": "2027-01-20T09:30",
-      "subject": "Lezione: Fisica (docente: MAZZA DAVIDE)",
-      "uid": "247087505cb74acc09953a3e@unirsr-calendar"
-    },
     "2493e9f3fa4579e38f10f242@unirsr-calendar": {
       "date": "2027-01-15",
       "end": "2027-01-15T16:30",
@@ -368,6 +377,15 @@
       "start": "2026-11-02T11:30",
       "subject": "Lezione: Fisica (docente: MAZZA DAVIDE)",
       "uid": "30e82534045c08c5e3ef0cc8@unirsr-calendar"
+    },
+    "315dc5573e47ffc76dbadc8a@unirsr-calendar": {
+      "date": "2027-01-13",
+      "end": "2027-01-13T11:30",
+      "location": "DIBIT1 Aula AVICENNA (piano terra)",
+      "raw": "09:30-11:30 | Lezione: Fisica (docente: ALOI ERIKA) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
+      "start": "2027-01-13T09:30",
+      "subject": "Lezione: Fisica (docente: ALOI ERIKA)",
+      "uid": "315dc5573e47ffc76dbadc8a@unirsr-calendar"
     },
     "31691562b402c0118fc21a70@unirsr-calendar": {
       "date": "2026-12-17",
@@ -486,15 +504,6 @@
       "subject": "Lezione: Chimica e propedeutica biochimica (docente: CORTI ANGELO)",
       "uid": "48d1926b0cd71ce612df002d@unirsr-calendar"
     },
-    "49b77d018eb7609eaa0b3470@unirsr-calendar": {
-      "date": "2027-01-21",
-      "end": "2027-01-21T11:30",
-      "location": "DIBIT1 Aula AVICENNA (piano terra)",
-      "raw": "09:30-11:30 | Lezione: Fisica (docente: ALOI ERIKA) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
-      "start": "2027-01-21T09:30",
-      "subject": "Lezione: Fisica (docente: ALOI ERIKA)",
-      "uid": "49b77d018eb7609eaa0b3470@unirsr-calendar"
-    },
     "4ab8981dc55643b19ca76c51@unirsr-calendar": {
       "date": "2026-10-21",
       "end": "2026-10-21T11:30",
@@ -558,15 +567,6 @@
       "subject": "Lezione: Biologia (docente: PANINA PAOLA)",
       "uid": "57bce6488102655b6709dfe6@unirsr-calendar"
     },
-    "57f069dd06f01e62e0b48eac@unirsr-calendar": {
-      "date": "2026-12-22",
-      "end": "2026-12-22T13:30",
-      "location": "DIBIT1 Aula AVICENNA (piano terra)",
-      "raw": "11:30-13:30 | Lezione: Fisica (docente: MAZZA DAVIDE) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
-      "start": "2026-12-22T11:30",
-      "subject": "Lezione: Fisica (docente: MAZZA DAVIDE)",
-      "uid": "57f069dd06f01e62e0b48eac@unirsr-calendar"
-    },
     "586261080ff7ded7467e2b04@unirsr-calendar": {
       "date": "2026-12-03",
       "end": "2026-12-03T11:30",
@@ -602,15 +602,6 @@
       "start": "2026-10-23T11:30",
       "subject": "Lezione: Chimica e propedeutica biochimica (docente: DEGANO MASSIMO)",
       "uid": "5b5f9e1fdae0bf60244b9776@unirsr-calendar"
-    },
-    "5cf3634f4d2de8fac56a844d@unirsr-calendar": {
-      "date": "2027-01-08",
-      "end": "2027-01-08T13:30",
-      "location": "DIBIT1 Aula AVICENNA (piano terra)",
-      "raw": "11:30-13:30 | Lezione: Fisica (docente: MAZZA DAVIDE) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
-      "start": "2027-01-08T11:30",
-      "subject": "Lezione: Fisica (docente: MAZZA DAVIDE)",
-      "uid": "5cf3634f4d2de8fac56a844d@unirsr-calendar"
     },
     "5e40c780d661cfbe17a45750@unirsr-calendar": {
       "date": "2026-11-30",
@@ -747,15 +738,6 @@
       "subject": "Lezione: Chimica e propedeutica biochimica (docente: PESCIO PAOLO)",
       "uid": "7b43caf3d6b4407f75451b16@unirsr-calendar"
     },
-    "7c2471214c4ab7a73bcb23c2@unirsr-calendar": {
-      "date": "2027-01-19",
-      "end": "2027-01-19T11:30",
-      "location": "DIBIT1 Aula AVICENNA (piano terra)",
-      "raw": "09:30-11:30 | Lezione: Fisica (docente: MAZZA DAVIDE) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
-      "start": "2027-01-19T09:30",
-      "subject": "Lezione: Fisica (docente: MAZZA DAVIDE)",
-      "uid": "7c2471214c4ab7a73bcb23c2@unirsr-calendar"
-    },
     "7c52ca71d304b9638de25b97@unirsr-calendar": {
       "date": "2026-12-11",
       "end": "2026-12-11T16:30",
@@ -837,6 +819,15 @@
       "subject": "Lezione: Statistica medica ed epidemiologia (docente: AMBROSI ALESSANDRO)",
       "uid": "904f53c93bbe7aac2ff2230e@unirsr-calendar"
     },
+    "92f1ec05af466a7e743479ab@unirsr-calendar": {
+      "date": "2027-01-22",
+      "end": "2027-01-22T16:30",
+      "location": "DIBIT1 Aula AVICENNA (piano terra)",
+      "raw": "14:30-16:30 | Lezione: Fisica (docente: MAZZA / ALOI / ZAMBRANO) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
+      "start": "2027-01-22T14:30",
+      "subject": "Lezione: Fisica (docente: MAZZA / ALOI / ZAMBRANO)",
+      "uid": "92f1ec05af466a7e743479ab@unirsr-calendar"
+    },
     "93101d92ccc8a50d9587ec07@unirsr-calendar": {
       "date": "2026-12-01",
       "end": "2026-12-01T13:30",
@@ -845,6 +836,15 @@
       "start": "2026-12-01T09:30",
       "subject": "Lezione: Fisica (docente: MAZZA DAVIDE)",
       "uid": "93101d92ccc8a50d9587ec07@unirsr-calendar"
+    },
+    "932bace1be2f5997b7e773b8@unirsr-calendar": {
+      "date": "2027-01-22",
+      "end": "2027-01-22T13:30",
+      "location": "DIBIT1 Aula AVICENNA (piano terra)",
+      "raw": "09:30-13:30 | Lezione: Fisica (docente: MAZZA / ALOI / ZAMBRANO) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
+      "start": "2027-01-22T09:30",
+      "subject": "Lezione: Fisica (docente: MAZZA / ALOI / ZAMBRANO)",
+      "uid": "932bace1be2f5997b7e773b8@unirsr-calendar"
     },
     "9389c57a2c7f652c9c7a241d@unirsr-calendar": {
       "date": "2027-01-12",
@@ -1035,6 +1035,15 @@
       "subject": "Lezione: Statistica medica ed epidemiologia (docente: AMBROSI ALESSANDRO)",
       "uid": "ab0cc570d13a33a2f06f9e72@unirsr-calendar"
     },
+    "ab70b878ae38a25dbe6ea9f0@unirsr-calendar": {
+      "date": "2026-12-22",
+      "end": "2026-12-22T13:30",
+      "location": "DIBIT1 Aula AVICENNA (piano terra)",
+      "raw": "11:30-13:30 | Lezione: Fisica (docente: ZAMBRANO SAMUEL) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
+      "start": "2026-12-22T11:30",
+      "subject": "Lezione: Fisica (docente: ZAMBRANO SAMUEL)",
+      "uid": "ab70b878ae38a25dbe6ea9f0@unirsr-calendar"
+    },
     "ad26285eabde5e8d8efb038a@unirsr-calendar": {
       "date": "2026-12-09",
       "end": "2026-12-09T16:30",
@@ -1043,15 +1052,6 @@
       "start": "2026-12-09T14:30",
       "subject": "Lezione: Statistica medica ed epidemiologia (docente: AMBROSI ALESSANDRO)",
       "uid": "ad26285eabde5e8d8efb038a@unirsr-calendar"
-    },
-    "ad410d7c56d316567fc0759e@unirsr-calendar": {
-      "date": "2027-01-14",
-      "end": "2027-01-14T11:30",
-      "location": "DIBIT1 Aula AVICENNA (piano terra)",
-      "raw": "09:30-11:30 | Lezione: Fisica (docente: MAZZA DAVIDE) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
-      "start": "2027-01-14T09:30",
-      "subject": "Lezione: Fisica (docente: MAZZA DAVIDE)",
-      "uid": "ad410d7c56d316567fc0759e@unirsr-calendar"
     },
     "af3dabb398fae9a4e9329e6b@unirsr-calendar": {
       "date": "2026-10-30",
@@ -1088,15 +1088,6 @@
       "start": "2026-11-17T11:30",
       "subject": "Lezione: Statistica medica ed epidemiologia (docente: AMBROSI ALESSANDRO)",
       "uid": "b34947c18bfb2b3b95af2fe3@unirsr-calendar"
-    },
-    "b3b6ac2da5da36281a0b93ed@unirsr-calendar": {
-      "date": "2027-01-11",
-      "end": "2027-01-11T18:30",
-      "location": "DIBIT1 Aula AVICENNA (piano terra)",
-      "raw": "14:30-18:30 | Lezione: Fisica (docente: ALOI ERIKA) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
-      "start": "2027-01-11T14:30",
-      "subject": "Lezione: Fisica (docente: ALOI ERIKA)",
-      "uid": "b3b6ac2da5da36281a0b93ed@unirsr-calendar"
     },
     "b502f0b03309cbbc21d7e539@unirsr-calendar": {
       "date": "2026-12-02",
@@ -1457,15 +1448,6 @@
       "start": "2026-11-06T11:30",
       "subject": "Lezione: Chimica e propedeutica biochimica (docente: DEGANO MASSIMO)",
       "uid": "f6fbd1e5a05d832300b7a4ed@unirsr-calendar"
-    },
-    "f71c808ecc5338de9a20f002@unirsr-calendar": {
-      "date": "2027-01-13",
-      "end": "2027-01-13T11:30",
-      "location": "DIBIT1 Aula AVICENNA (piano terra)",
-      "raw": "09:30-11:30 | Lezione: Fisica (docente: MAZZA DAVIDE) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
-      "start": "2027-01-13T09:30",
-      "subject": "Lezione: Fisica (docente: MAZZA DAVIDE)",
-      "uid": "f71c808ecc5338de9a20f002@unirsr-calendar"
     },
     "f7317e54f59df9d792b235bd@unirsr-calendar": {
       "date": "2027-01-19",
