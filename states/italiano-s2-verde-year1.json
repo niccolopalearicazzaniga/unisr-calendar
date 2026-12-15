@@ -846,6 +846,15 @@
       "subject": "Lezione: Chimica e propedeutica biochimica (LINEA VERDE) (docente: ANASTASIA LUIGI)",
       "uid": "9286b2c1c241e5d38f8c6d6b@unirsr-calendar"
     },
+    "9461c4c51279246c44dc1d11@unirsr-calendar": {
+      "date": "2026-12-18",
+      "end": "2026-12-18T13:30",
+      "location": "BORROMINI Aula BO101 (1 piano)",
+      "raw": "11:30-13:30 | Lezione: Statistica (LINEA VERDE) (docente: BITETTO ALESSANDRO) | Corso di Laurea magistrale in Medicina e Chirurgia 2 | 1",
+      "start": "2026-12-18T11:30",
+      "subject": "Lezione: Statistica (LINEA VERDE) (docente: BITETTO ALESSANDRO)",
+      "uid": "9461c4c51279246c44dc1d11@unirsr-calendar"
+    },
     "94deb93f0f2ce2be205eae38@unirsr-calendar": {
       "date": "2026-10-09",
       "end": "2026-10-09T16:30",
@@ -1097,15 +1106,6 @@
       "start": "2026-12-21T11:30",
       "subject": "Lezione: Comunicazione Clinica in Lingua Inglese e Storia della Medicina (LINEA VERDE) (docente: JOHN MICHAEL ELLIS)",
       "uid": "ddfc2437e73173f846739709@unirsr-calendar"
-    },
-    "df8828efac879a747f33fc98@unirsr-calendar": {
-      "date": "2026-12-15",
-      "end": "2026-12-15T13:30",
-      "location": "BORROMINI Aula BO101 (1 piano)",
-      "raw": "11:30-13:30 | Lezione: Statistica (LINEA VERDE) (docente: BITETTO ALESSANDRO) | Corso di Laurea magistrale in Medicina e Chirurgia 2 | 1",
-      "start": "2026-12-15T11:30",
-      "subject": "Lezione: Statistica (LINEA VERDE) (docente: BITETTO ALESSANDRO)",
-      "uid": "df8828efac879a747f33fc98@unirsr-calendar"
     },
     "e336b39489cbddca3f4e3f01@unirsr-calendar": {
       "date": "2026-10-15",

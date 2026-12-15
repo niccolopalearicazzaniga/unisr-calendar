@@ -677,10 +677,10 @@
     },
     "6b8f99665bbac95f01251011@unirsr-calendar": {
       "date": "2026-12-17",
-      "end": "2026-12-17T18:30",
+      "end": "2026-12-17T17:00",
       "location": "DIBIT1 Aula AVICENNA (piano terra)",
-      "raw": "16:30-18:30 | Lezione: Fisica (docente: ZAMBRANO SAMUEL) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
-      "start": "2026-12-17T16:30",
+      "raw": "15:00-17:00 | Lezione: Fisica (docente: ZAMBRANO SAMUEL) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
+      "start": "2026-12-17T15:00",
       "subject": "Lezione: Fisica (docente: ZAMBRANO SAMUEL)",
       "uid": "6b8f99665bbac95f01251011@unirsr-calendar"
     },
@@ -1062,6 +1062,15 @@
       "subject": "Lezione: Chimica e propedeutica biochimica (docente: DEGANO MASSIMO)",
       "uid": "af3dabb398fae9a4e9329e6b@unirsr-calendar"
     },
+    "b1e215a980188ad4f3bfd7b4@unirsr-calendar": {
+      "date": "2026-12-21",
+      "end": "2026-12-21T18:30",
+      "location": "DIBIT1 Aula AVICENNA (piano terra)",
+      "raw": "16:30-18:30 | Lezione: Chimica e propedeutica biochimica (docente: PESCIO PAOLO) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
+      "start": "2026-12-21T16:30",
+      "subject": "Lezione: Chimica e propedeutica biochimica (docente: PESCIO PAOLO)",
+      "uid": "b1e215a980188ad4f3bfd7b4@unirsr-calendar"
+    },
     "b25d43513f0bbced224c7634@unirsr-calendar": {
       "date": "2026-10-14",
       "end": "2026-10-14T18:30",
@@ -1430,15 +1439,6 @@
       "start": "2026-11-13T14:30",
       "subject": "Lezione: Biologia (docente: CIONI JEAN-MICHEL)",
       "uid": "f47b5a0048c05e975be2fe74@unirsr-calendar"
-    },
-    "f5b5df280fb1504a2136cb68@unirsr-calendar": {
-      "date": "2026-12-17",
-      "end": "2026-12-17T16:30",
-      "location": "DIBIT1 Aula AVICENNA (piano terra)",
-      "raw": "14:30-16:30 | Lezione: Chimica e propedeutica biochimica (docente: CORTI ANGELO) | Corso di Laurea Magistrale in Odontoiatria e Protesi Dentaria | 1",
-      "start": "2026-12-17T14:30",
-      "subject": "Lezione: Chimica e propedeutica biochimica (docente: CORTI ANGELO)",
-      "uid": "f5b5df280fb1504a2136cb68@unirsr-calendar"
     },
     "f6fbd1e5a05d832300b7a4ed@unirsr-calendar": {
       "date": "2026-11-06",
