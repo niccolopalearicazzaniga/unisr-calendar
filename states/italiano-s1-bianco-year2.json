@@ -668,10 +668,10 @@
     },
     "65516e196af461819c3006ed@unirsr-calendar": {
       "date": "2026-12-16",
-      "end": "2026-12-16T15:30",
+      "end": "2026-12-16T17:30",
       "location": "CANOVA Aula CA101 (1 piano)",
-      "raw": "13:30-15:30 | Lezione: Morfologia Umana (LINEA BIANCA) (docente: TACCHETTI CARLO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
-      "start": "2026-12-16T13:30",
+      "raw": "15:30-17:30 | Lezione: Morfologia Umana (LINEA BIANCA) (docente: TACCHETTI CARLO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
+      "start": "2026-12-16T15:30",
       "subject": "Lezione: Morfologia Umana (LINEA BIANCA) (docente: TACCHETTI CARLO)",
       "uid": "65516e196af461819c3006ed@unirsr-calendar"
     },
