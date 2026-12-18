@@ -183,7 +183,7 @@
     "2af21562c3aaf687de86543e@unirsr-calendar": {
       "date": "2026-12-21",
       "end": "2026-12-21T15:30",
-      "location": "VASARI Aula VA101 (1 piano)",
+      "location": "VASARI Aula VA202 (2 piano)",
       "raw": "13:30-15:30 | Lezione: Genetica Medica (LINEA ROSSA) (docente: MALTECCA FRANCESCA) | Corso di Laurea magistrale in Medicina e Chirurgia 3 | 2",
       "start": "2026-12-21T13:30",
       "subject": "Lezione: Genetica Medica (LINEA ROSSA) (docente: MALTECCA FRANCESCA)",
@@ -804,7 +804,7 @@
     "95a41b87b3bba5773f93ff4c@unirsr-calendar": {
       "date": "2026-12-21",
       "end": "2026-12-21T12:30",
-      "location": "VASARI Aula VA101 (1 piano)",
+      "location": "VASARI Aula VA202 (2 piano)",
       "raw": "10:30-12:30 | Lezione: Fisiologia (LINEA ROSSA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia 3 | 2",
       "start": "2026-12-21T10:30",
       "subject": "Lezione: Fisiologia (LINEA ROSSA) (docente: PIEMONTI LORENZO)",
@@ -1025,6 +1025,15 @@
       "start": "2026-11-23T15:30",
       "subject": "Lezione: Istologia (LINEA ROSSA) (docente: CANTORE ALESSIO)",
       "uid": "bb27d2c183875bd82117e7e8@unirsr-calendar"
+    },
+    "bb44c7a6056fc10a4485dafe@unirsr-calendar": {
+      "date": "2027-01-07",
+      "end": "2027-01-07T12:30",
+      "location": "BORROMINI Aula BO202 (2 piano)",
+      "raw": "10:30-12:30 | Lezione: Fisiologia (LINEA ROSSA) (docente: POZZER DIEGO) | Corso di Laurea magistrale in Medicina e Chirurgia 3 | 2",
+      "start": "2027-01-07T10:30",
+      "subject": "Lezione: Fisiologia (LINEA ROSSA) (docente: POZZER DIEGO)",
+      "uid": "bb44c7a6056fc10a4485dafe@unirsr-calendar"
     },
     "c06eeecf62eceb9e29c03369@unirsr-calendar": {
       "date": "2026-11-17",
@@ -1295,15 +1304,6 @@
       "start": "2026-10-22T13:30",
       "subject": "Lezione: Morfologia Umana (LINEA ROSSA) (docente: VITALE MARCO)",
       "uid": "eb7953c463c317f7a4df0152@unirsr-calendar"
-    },
-    "eb979a22bddd0ad586e8e519@unirsr-calendar": {
-      "date": "2027-01-06",
-      "end": "2027-01-06T12:30",
-      "location": "BORROMINI Aula BO401 (4 piano)",
-      "raw": "10:30-12:30 | Lezione: Fisiologia (LINEA ROSSA) (docente: POZZER DIEGO) | Corso di Laurea magistrale in Medicina e Chirurgia 3 | 2",
-      "start": "2027-01-06T10:30",
-      "subject": "Lezione: Fisiologia (LINEA ROSSA) (docente: POZZER DIEGO)",
-      "uid": "eb979a22bddd0ad586e8e519@unirsr-calendar"
     },
     "ebdbbffa7daeb39a2d81ef0a@unirsr-calendar": {
       "date": "2026-11-30",
