@@ -108,15 +108,6 @@
       "subject": "Lezione: 3 - Fondamenti morfologici e funzionali della vita (docente: CITTERIO GIOVANNI)",
       "uid": "1f77d104d9a026ebb95d0b92@unirsr-calendar"
     },
-    "224d7208e2ef43a036899d60@unirsr-calendar": {
-      "date": "2026-12-22",
-      "end": "2026-12-22T13:00",
-      "location": "DIBIT2 Aula ERACLITO (1 piano)",
-      "raw": "11:00-13:00 | Lezione: 1 - Infermieristica Generale, Clinica e Metodologia Applicata (docente: GALLI EMANUELE) | Corso di Laurea in Infermieristica | 1",
-      "start": "2026-12-22T11:00",
-      "subject": "Lezione: 1 - Infermieristica Generale, Clinica e Metodologia Applicata (docente: GALLI EMANUELE)",
-      "uid": "224d7208e2ef43a036899d60@unirsr-calendar"
-    },
     "23136843049e88f597454cab@unirsr-calendar": {
       "date": "2026-12-17",
       "end": "2026-12-17T15:00",
@@ -233,15 +224,6 @@
       "start": "2026-10-22T11:00",
       "subject": "Lezione: 2 - Fondamenti biomolecolari della vita (docente: VAGO RICCARDO)",
       "uid": "3a8457577820cd2219f8cc7a@unirsr-calendar"
-    },
-    "3afecb92c68c42f92f809a60@unirsr-calendar": {
-      "date": "2026-12-21",
-      "end": "2026-12-21T16:00",
-      "location": "DIBIT2 Aula ERACLITO (1 piano)",
-      "raw": "14:00-16:00 | Lezione: 3 - Fondamenti morfologici e funzionali della vita (docente: CITTERIO GIOVANNI) | Corso di Laurea in Infermieristica | 1",
-      "start": "2026-12-21T14:00",
-      "subject": "Lezione: 3 - Fondamenti morfologici e funzionali della vita (docente: CITTERIO GIOVANNI)",
-      "uid": "3afecb92c68c42f92f809a60@unirsr-calendar"
     },
     "3b2e014c581d9ae3d77c8d78@unirsr-calendar": {
       "date": "2026-12-21",
@@ -629,6 +611,15 @@
       "start": "2026-11-09T09:00",
       "subject": "Lezione: 2 - Fondamenti biomolecolari della vita (docente: VAGO RICCARDO)",
       "uid": "8638228050ade203c849b402@unirsr-calendar"
+    },
+    "87a162946f73893b98487725@unirsr-calendar": {
+      "date": "2026-12-22",
+      "end": "2026-12-22T13:00",
+      "location": "DIBIT2 Aula ERACLITO (1 piano)",
+      "raw": "11:00-13:00 | Lezione: 3 - Fondamenti morfologici e funzionali della vita (docente: CITTERIO GIOVANNI) | Corso di Laurea in Infermieristica | 1",
+      "start": "2026-12-22T11:00",
+      "subject": "Lezione: 3 - Fondamenti morfologici e funzionali della vita (docente: CITTERIO GIOVANNI)",
+      "uid": "87a162946f73893b98487725@unirsr-calendar"
     },
     "8c2ad6097caa5809d8e8350f@unirsr-calendar": {
       "date": "2026-12-16",
