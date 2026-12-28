@@ -858,7 +858,7 @@
     "860d16066987203841fe6cae@unirsr-calendar": {
       "date": "2027-01-08",
       "end": "2027-01-08T12:30",
-      "location": "CANOVA Aula CA201 (2 piano)",
+      "location": "VASARI Aula VA301 (3 piano)",
       "raw": "10:30-12:30 | Lezione: Morfologia Umana (LINEA AZZURRA) (docente: FALLETTA PAOLA) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2027-01-08T10:30",
       "subject": "Lezione: Morfologia Umana (LINEA AZZURRA) (docente: FALLETTA PAOLA)",
@@ -876,7 +876,7 @@
     "89763198f219dd790917f2a5@unirsr-calendar": {
       "date": "2027-01-08",
       "end": "2027-01-08T15:30",
-      "location": "CANOVA Aula CA301 (3 piano)",
+      "location": "VASARI Aula VA301 (3 piano)",
       "raw": "13:30-15:30 | Lezione: Genetica Medica (LINEA AZZURRA) (docente: DE RITIS DANIELE) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2027-01-08T13:30",
       "subject": "Lezione: Genetica Medica (LINEA AZZURRA) (docente: DE RITIS DANIELE)",
@@ -1128,7 +1128,7 @@
     "b0751c87194e1afe164f23d7@unirsr-calendar": {
       "date": "2027-01-07",
       "end": "2027-01-07T15:30",
-      "location": "CANOVA Aula CA101 (1 piano)",
+      "location": "VASARI Aula VA301 (3 piano)",
       "raw": "13:30-15:30 | Lezione: Istologia (LINEA AZZURRA) (docente: LOMBARDO ANGELO LEONE) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2027-01-07T13:30",
       "subject": "Lezione: Istologia (LINEA AZZURRA) (docente: LOMBARDO ANGELO LEONE)",
@@ -1245,7 +1245,7 @@
     "c4fc6e8835da6813af3ed0f2@unirsr-calendar": {
       "date": "2027-01-08",
       "end": "2027-01-08T10:30",
-      "location": "CANOVA Aula CA202 (2 piano)",
+      "location": "VASARI Aula VA301 (3 piano)",
       "raw": "08:30-10:30 | Lezione: Fisiologia (LINEA AZZURRA) (docente: PIEMONTI LORENZO) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2027-01-08T08:30",
       "subject": "Lezione: Fisiologia (LINEA AZZURRA) (docente: PIEMONTI LORENZO)",
@@ -1362,7 +1362,7 @@
     "d42b913abc1401f96760d8e6@unirsr-calendar": {
       "date": "2027-01-07",
       "end": "2027-01-07T17:30",
-      "location": "CANOVA Aula CA101 (1 piano)",
+      "location": "VASARI Aula VA301 (3 piano)",
       "raw": "15:30-17:30 | Lezione: Istologia (LINEA AZZURRA) (docente: LOMBARDO ANGELO LEONE) | Corso di Laurea magistrale in Medicina e Chirurgia | 2",
       "start": "2027-01-07T15:30",
       "subject": "Lezione: Istologia (LINEA AZZURRA) (docente: LOMBARDO ANGELO LEONE)",
