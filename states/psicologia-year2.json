@@ -1,5 +1,14 @@
 {
   "lessons": {
+    "036ac118313f6aa1d266d242@unirsr-calendar": {
+      "date": "2027-04-12",
+      "end": "2027-04-12T18:00",
+      "location": "DIBIT2 Aula S. MARTINO (1 piano)",
+      "raw": "16:00-18:00 | Lezione: Laboratorio di Statistica Applicata (docente: ALESSANDRO NONIS / MARIA GIOVANNA SCARALE) | Corso di Laurea in Scienze e Tecniche Psicologiche | 2",
+      "start": "2027-04-12T16:00",
+      "subject": "Lezione: Laboratorio di Statistica Applicata (docente: ALESSANDRO NONIS / MARIA GIOVANNA SCARALE)",
+      "uid": "036ac118313f6aa1d266d242@unirsr-calendar"
+    },
     "0420228e4686209e329a6840@unirsr-calendar": {
       "date": "2026-12-22",
       "end": "2026-12-22T18:00",
@@ -557,6 +566,15 @@
       "start": "2026-11-17T14:00",
       "subject": "Lezione: Psicologia sociale e metodologia della ricerca psicosociale (docente: SCIARA SIMONA)",
       "uid": "a5e2797ec441d78321a58a42@unirsr-calendar"
+    },
+    "a615b561b834b0905354c119@unirsr-calendar": {
+      "date": "2027-04-12",
+      "end": "2027-04-12T18:00",
+      "location": "DIBIT2 Aula S. LEONE MAGNO (piano -1)",
+      "raw": "16:00-18:00 | Lezione: Laboratorio di Statistica Applicata (docente: ALESSANDRO NONIS / MARIA GIOVANNA SCARALE) | Corso di Laurea in Scienze e Tecniche Psicologiche | 2",
+      "start": "2027-04-12T16:00",
+      "subject": "Lezione: Laboratorio di Statistica Applicata (docente: ALESSANDRO NONIS / MARIA GIOVANNA SCARALE)",
+      "uid": "a615b561b834b0905354c119@unirsr-calendar"
     },
     "a6e5437216445286962c2e97@unirsr-calendar": {
       "date": "2026-11-18",
